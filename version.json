@@ -1,0 +1,9 @@
+{
+  "version": "2.0.0",
+  "notes": {
+    "tr": "- Düzenlenmiş sürümün ilk sürümü (özgün SplitWire-Turkey 1.5.7 temel alındı).\n- Dört dilde eksik olan 97 arayüz metni tamamlandı.\n- Güncelleme bildirimi ve bağlantılar bu sürümün kendi deposuna yönlendirildi.",
+    "en": "- First release of the edited version (based on the original SplitWire-Turkey 1.5.7).\n- 97 interface texts that were missing in all four languages have been added.\n- Update notifications and links now point to this edition's own repository.",
+    "ru": "- Первый выпуск отредактированной версии (на основе оригинального SplitWire-Turkey 1.5.7).\n- Добавлены 97 текстов интерфейса, отсутствовавших на всех четырёх языках.\n- Уведомления об обновлениях и ссылки теперь ведут в собственный репозиторий этой редакции.",
+    "es": "- Primera versión de la edición modificada (basada en el SplitWire-Turkey 1.5.7 original).\n- Se añadieron 97 textos de la interfaz que faltaban en los cuatro idiomas.\n- Las notificaciones de actualización y los enlaces ahora apuntan al repositorio propio de esta edición."
+  }
+}
