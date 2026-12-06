@@ -1,9 +1,9 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "notes": {
-    "tr": "- Düzenlenmiş sürümün ilk sürümü (özgün SplitWire-Turkey 1.5.7 temel alındı).\n- Dört dilde eksik olan 97 arayüz metni tamamlandı.\n- Güncelleme bildirimi ve bağlantılar bu sürümün kendi deposuna yönlendirildi.",
-    "en": "- First release of the edited version (based on the original SplitWire-Turkey 1.5.7).\n- 97 interface texts that were missing in all four languages have been added.\n- Update notifications and links now point to this edition's own repository.",
-    "ru": "- Первый выпуск отредактированной версии (на основе оригинального SplitWire-Turkey 1.5.7).\n- Добавлены 97 текстов интерфейса, отсутствовавших на всех четырёх языках.\n- Уведомления об обновлениях и ссылки теперь ведут в собственный репозиторий этой редакции.",
-    "es": "- Primera versión de la edición modificada (basada en el SplitWire-Turkey 1.5.7 original).\n- Se añadieron 97 textos de la interfaz que faltaban en los cuatro idiomas.\n- Las notificaciones de actualización y los enlaces ahora apuntan al repositorio propio de esta edición."
+    "tr": "- GoodbyeDPI: \"En İyi Ayarı Bul\" ile bu ağ için en hızlı çalışan hazır ayar otomatik seçilir.\n- GoodbyeDPI: hız ve kararlılık seçenekleri eklendi; kara liste açıkken Discord ve tarayıcılarda görülen bağlantı kesilmeleri giderildi.\n- GoodbyeDPI hazır ayarları sadeleşti (25 yerine 8) ve artık güncellemeyle yenileniyor.\n- Gelişmiş: DNS sağlayıcı seçimi ve \"En Hızlıyı Bul\" eklendi.",
+    "en": "- GoodbyeDPI: \"Find Best Preset\" automatically selects the fastest working preset for this network.\n- GoodbyeDPI: speed and stability options added; connection drops seen in Discord and browsers with the blacklist on are fixed.\n- GoodbyeDPI presets were trimmed (8 instead of 25) and are now refreshed on update.\n- Advanced: DNS provider selection and \"Find Fastest\" added.",
+    "ru": "- GoodbyeDPI: «Найти лучший пресет» автоматически выбирает самый быстрый рабочий пресет для этой сети.\n- GoodbyeDPI: добавлены параметры скорости и стабильности; устранены обрывы соединений в Discord и браузерах при включённом чёрном списке.\n- Пресетов GoodbyeDPI стало меньше (8 вместо 25), и теперь они обновляются вместе с приложением.\n- Дополнительно: добавлены выбор DNS-провайдера и «Найти быстрейший».",
+    "es": "- GoodbyeDPI: \"Buscar el mejor ajuste\" elige automáticamente el ajuste más rápido que funciona en esta red.\n- GoodbyeDPI: se añadieron opciones de velocidad y estabilidad; se corrigieron los cortes de conexión en Discord y navegadores con la lista negra activada.\n- Los ajustes de GoodbyeDPI se redujeron (8 en lugar de 25) y ahora se renuevan al actualizar.\n- Avanzado: se añadieron la selección de proveedor DNS y \"Buscar el más rápido\"."
   }
 }
